@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            height: 300px;
+            width: 300px;
+            /* color name */
+            background: red;
+            /* hex code */
+            background: #00ff00;
+            /* rgb value ->0 to 255 */
+            background: rgb(255,0,255);
+            /* rgba - red green blue alpha */
+            background: rgba(255,0,255,0.4);
+
+            /* background: linear-gradient(45deg,red 10%,cyan 0%,blue 10%); */
+            background:repeating-linear-gradient(red,cyan 10%);
+            background: radial-gradient(red,green,blue);
+            background: repeating-radial-gradient(red,green,blue 10%);
+            
+            background: url("https://images.unsplash.com/photo-1701860070190-d794350fab54?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bW9ua2V5JTIwZm9yZXN0fGVufDB8fDB8fHww");
+            background-size: cover;
+            background-size: contain;
+            /* background-repeat: repeat; */
+            background-repeat: repeat-x;
+            background-repeat: repeat-y;
+            background-size: 100% 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="a">
+
+    </div>
+   
+</body>
+</html>
