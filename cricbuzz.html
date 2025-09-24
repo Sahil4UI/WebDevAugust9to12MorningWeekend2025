@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: helvetica, "Segoe UI", Arial, sans-serif;
+        }
+        *{
+            box-sizing: border-box;
+        }
+         h1,h2,h3,h4,h5,h6{
+            margin-top: 0;
+        }
+        ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        a{
+            text-decoration: none;
+        }
+        .w-100{
+            width: 100%;
+        }
+        .left{
+            float: left;
+        }
+        .right{
+            float: right;
+        }
+
+        .row:after{
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+       
+        #container{
+            width: 1000px;
+            margin: 10px auto 0 auto;
+        }
+        .header{
+            background-color: #029270;
+            
+        }
+        .header .logo{
+            width: 14%;
+        }
+        .header .logo a{
+            display: block;
+            padding: 8px 18px;
+        }
+        .header .nav{
+            width: 80%;
+        }
+        .header .nav ul li a{
+            color: white;
+            display: block;
+            padding: 16px 6px;
+            font-size: 14px;
+        }
+        .header .nav ul li {
+            display: inline-block;
+        }
+        .header .nav ul li a:hover{
+            background-color: #038062;
+        }
+        .header .nav ul li a i{
+            font-size: 12px;
+            margin-left: 5px;
+        }
+        .header .nav ul li:last-child a{
+            background-color: white;
+            color: black;
+            padding: 8px 22px;
+            border-radius: 20px;
+
+        }
+    </style>
+</head>
+<body>
+   <div id="container">
+     <div class="header row">
+        <div class="logo left">
+            <a href="#">
+                <img class="w-100" src="https://static.cricbuzz.com/images/cb_logo.svg" alt="">
+            </a>
+        </div>
+        <div class="nav left">
+            <ul>
+                <li><a href="#">Live Scores</a></li>
+                <li><a href="#">Schedule</a></li>
+                <li><a href="#">Archives</a></li>
+                <li><a href="#">News<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">Series<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">Teams<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">Videos<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">Ranking<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">More<i class="fa-solid fa-caret-down"></i></a></li>
+                <li><a href="#">Cricbuzz Plus</a></li>
+            </ul>
+        </div>
+    </div>
+   </div>
+
+   <script src="https://kit.fontawesome.com/cd00034d8b.js" crossorigin="anonymous"></script>
+</body>
+</html>
